@@ -1,7 +1,7 @@
-+ [Basic microservice that sends a response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#basic-microservice-that-sends-a-response)
++ [Microservice that sends a single response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#basic-microservice-that-sends-a-response)
 + [Microservice that can send more then one type of response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-can-send-more-then-one-type-of-response)
 
-### Basic microservice that sends a response
+### Microservice that sends a single response
 
 The client sends a `Widget` object located in the `example` proto file, and receives back a `WidgetInstance` object that is located in the `widgets` proto file.
 
