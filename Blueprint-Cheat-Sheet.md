@@ -9,6 +9,8 @@
 ##### Client
 + [Send a request to a client that doesn't return a response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#send-a-request-to-a-client-that-doesnt-return-a-response)
 + [Send a request to a client that returns a single response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#send-a-request-to-a-client-that-returns-a-single-response)
++ [Send a request to a client that can send more then one response]()
++ [Send a request to a client that can receive sub requests]()
 
 
 ***
@@ -160,6 +162,54 @@ client {
   response {
     description "Confirm the widget was received"
     uri "resource:///example/received/widget"
+  }
+
+}
+```
+
+#### Send a request to a client that can send more then one response
+
+```javascript
+client {
+
+  description "A new widget was received"
+  uri "client:///example/v1/new/widget"
+
+  response {
+    description "Confirm the widget was received"
+    uri "resource:///example/reply/generic-success"
+  }
+
+  response {
+    description "Reply with an error"
+    uri "resource:///example/reply/error"
+  }
+
+}
+```
+
+#### Send a request to a client that can receive sub requests
+
+
+```javascript
+client {
+
+  description "A new widget was received"
+  uri "client:///example/v1/new/widget"
+
+  request {
+    description "Kiss the widget that was just received"
+    uri "resource:///example/kiss/widget"
+  }
+
+  response {
+    description "Confirm the widget was received"
+    uri "resource:///example/reply/generic-success"
+  }
+
+  response {
+    description "Reply with an error"
+    uri "resource:///example/reply/error"
   }
 
 }
