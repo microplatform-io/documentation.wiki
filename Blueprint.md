@@ -10,7 +10,7 @@ The blueprint is the contract between the client and the microservices. Your pla
 
 ###History of the blueprint
 
-The blueprint was originally developed as way for the [client compiler](https://github.com/microplatform-io/documentation/wiki/Client-Compiler) to know what all the microservices were, so that it could generate a client library.
+The blueprint was originally developed as a way to write down all the microservices in a simple format that was both easy to read by a human, and easy to parse by a computer. The [client compiler](https://github.com/microplatform-io/documentation/wiki/Client-Compiler) could input a blueprint file along with a set of protobufs and output a client library.
 
 
 http://www.programmableweb.com/news/how-to-design-great-apis-api-first-design-and-raml/how-to/2015/07/10
