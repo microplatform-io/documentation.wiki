@@ -3,8 +3,7 @@
 + [Microservice that sends a single response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-sends-a-single-response)
 + [Microservice that can send more then one response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-can-send-more-then-one-response)
 + [Microservice that can receive sub requests](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-can-receive-sub-requests)
-+ [Override the context and payload the client sends to the microservice]()
-io/documentation/wiki/Blueprint-Cheat-Sheet#override-the-context-object-the-client-sends-to-the-microservice)
++ [Override the context and payload the client sends to the microservice](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet/_edit#override-the-context-and-payload-the-client-sends-to-the-microservice)
 
 ##### Client
 + [Send a request to a client that doesn't return a response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#send-a-request-to-a-client-that-doesnt-return-a-response)
@@ -90,7 +89,7 @@ microservice {
 }
 ```
 
-#### Override the object the client sends to the microservice
+#### Override the context and payload the client sends to the microservice
 
 ```javascript
 microservice {
