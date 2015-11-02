@@ -15,7 +15,7 @@ The blueprint was originally developed as a way to write down all the microservi
 
 Shortly after we had a working [client compiler](https://github.com/microplatform-io/documentation/wiki/Client-Compiler), we realized  that the [client compiler](https://github.com/microplatform-io/documentation/wiki/Client-Compiler) could take the blueprint and generate documentation that it would return with the compiled client library. As an added bonus, we also realized the [client compiler](https://github.com/microplatform-io/documentation/wiki/Client-Compiler) could generate sample code for each microservice and add it to the documentation. This was huge because it saved us from having to manually maintain documentation. We could now automatically generate documentation in markdown format and commit it to github.
 
-![](https://github.com/microplatform-io/documentation/blob/master/images/blueprint-to-documentation.png)
+![https://github.com/microplatform-io/documentation/blob/master/images/blueprint-to-documentation.png](https://github.com/microplatform-io/documentation/blob/master/images/blueprint-to-documentation.png)
 
 It's envisioned that the blueprint can be a tremendous aid in the [API-first approach](http://www.programmableweb.com/news/how-to-design-great-apis-api-first-design-and-raml/how-to/2015/07/10) to defining services.
 
