@@ -4,7 +4,7 @@
 + [Microservice that can return more then one response]()
 + [Microservice that can receive sub requests]()
 + [Override the context and payload the client sends to the microservice]()
-+ [Override the context and payload the microservice sends to the client]()
++ [Override the context and payload the microservice returns to the client]()
 
 ##### Client
 + [Client request that doesn't return a response]()
@@ -12,7 +12,7 @@
 + [Client request that can return more then one response]()
 + [Client request that can receive sub requests]()
 + [Override the context and payload the microservice sends to the client]()
-+ [Override the context and payload the client sends to the microservice]()
++ [Override the context and payload the client returns to the microservice]()
 
 ***
 
@@ -120,7 +120,7 @@ microservice {
 }
 ```
 
-#### Override the context and payload the microservice sends to the client
+#### Override the context and payload the microservice returns to the client
 
 ```javascript
 microservice {
@@ -258,7 +258,7 @@ client {
 }
 ```
 
-#### Override the context and payload the client sends to the microservice
+#### Override the context and payload the client returns to the microservice
 
 ```javascript
 client {
