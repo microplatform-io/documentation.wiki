@@ -14,7 +14,7 @@
 + [Client request that can receive sub requests](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#client-request-that-can-receive-sub-requests)
 + [Override the context and payload the microservice sends to the client](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#override-the-context-and-payload-the-microservice-sends-to-the-client)
 + [Override the context and payload the client returns to the microservice](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#override-the-context-and-payload-the-client-returns-to-the-microservice)
-+ [Adding documentation to explain how the request works]()
++ [Adding documentation to explain how the request works](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#adding-documentation-to-explain-how-the-request-works)
 
 ***
 
