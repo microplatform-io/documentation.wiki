@@ -10,8 +10,8 @@
 ```javascript
 microservice {
 
-  description "Get a widget"
-  uri "microservice:///example/v1/get/widget"
+  description "Create a widget"
+  uri "microservice:///example/v1/create/widget"
 
 }
 ```
