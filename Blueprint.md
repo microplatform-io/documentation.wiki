@@ -5,6 +5,7 @@ The blueprint is the contract between the client and the microservices. Your pla
 ###How is the blueprint used?
 
 + The [client compiler](https://github.com/microplatform-io/documentation/wiki/Client-Compiler) and the [microservice compiler](https://github.com/microplatform-io/documentation/wiki/Microservice-Compiler) are able to read a blueprint and generate libraries.
++ The blueprint can be parsed and documentation can be automatically generated.
 + A developer tasked with making changes to a microservice that someone else developed, can quickly see how the microservice interacts with the client by looking at the blueprint.
 
 
