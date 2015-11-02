@@ -2,6 +2,7 @@
 + [Microservice that can send more then one response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-can-send-more-then-one-response)
 + [Microservice that can receive sub requests](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-can-receive-sub-requests)
 + [Override the object the client sends to the microservice](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#override-the-object-the-client-sends-to-the-microservice)
++ [Override the context object the client sends to the microservice](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#override-the-context-object-the-client-sends-to-the-microservice)
 
 #### Microservice that sends a single response
 
@@ -73,6 +74,30 @@ microservice {
   payload {
     package "example"
     object "widget-lookup"
+  }
+
+  response {
+    description "Successfully received a widget back"
+    uri "resource:///widgets/reply/widget-instance"
+  }
+
+  response {
+    description "Failed to get a widget"
+    uri "resource:///example/reply/error"
+  }
+}
+```
+
+#### Override the context object the client sends to the microservice
+
+```javascript
+microservice {
+
+  description "Get a widget"
+  uri "microservice:///example/v1/get/widget"
+  context {
+    package "example"
+    object "new-context"
   }
 
   response {
