@@ -15,7 +15,6 @@ microservice {
     description "Successfully received a widget back"
     uri "resource:///widgets/reply/widget-instance"
   }
-
 }
 ```
 
@@ -25,12 +24,15 @@ The client sends a `Widget` object located in the `example` proto file, and can 
 
 ```javascript
 microservice {
+
   description "Get a widget"
   uri "microservice:///example/v1/get/widget"
+
   response {
     description "Successfully received a widget back"
     uri "resource:///widgets/reply/widget-instance"
   }
+
   response {
     description "Failed to retrieve a widget"
     uri "resource:///example/reply/error"
