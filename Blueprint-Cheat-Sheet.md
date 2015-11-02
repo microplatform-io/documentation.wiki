@@ -3,7 +3,7 @@
 + [Microservice that sends a single response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-sends-a-single-response)
 + [Microservice that can send more then one response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-can-send-more-then-one-response)
 + [Microservice that can receive sub requests](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-can-receive-sub-requests)
-+ [Microservice that only emits events to clients]()
++ [Microservice that only emits events to clients](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-only-emits-events-to-clients)
 + [Microservice that only emits requests to clients and can receive a response]()
 + [Override the context and payload the client sends to the microservice](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#override-the-context-and-payload-the-client-sends-to-the-microservice)
 
