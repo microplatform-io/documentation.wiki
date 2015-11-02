@@ -10,7 +10,7 @@
 + [Send a request to a client that doesn't return a response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#send-a-request-to-a-client-that-doesnt-return-a-response)
 + [Send a request to a client that returns a single response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#send-a-request-to-a-client-that-returns-a-single-response)
 + [Send a request to a client that can send more then one response]()
-+ [Send a request to a client that can receive sub requests]()
++ [Send a request to a client that can receive sub requests](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#send-a-request-to-a-client-that-can-receive-sub-requests)
 
 
 ***
