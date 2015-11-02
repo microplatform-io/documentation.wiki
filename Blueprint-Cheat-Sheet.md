@@ -1,17 +1,18 @@
 ##### Microservices
-+ [Microservice that doesn't return a response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-doesnt-send-a-response)
-+ [Microservice that returns a single response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-sends-a-single-response)
-+ [Microservice that can return more then one response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-can-send-more-then-one-response)
-+ [Microservice that can receive sub requests](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-can-receive-sub-requests)
-+ [Override the context and payload the client sends to the microservice](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#override-the-context-and-payload-the-client-sends-to-the-microservice)
-+ [Override the context and payload the microservice sends to the client](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#override-the-context-and-payload-the-client-sends-to-the-microservice)
++ [Microservice that doesn't return a response]()
++ [Microservice that returns a single response]()
++ [Microservice that can return more then one response]()
++ [Microservice that can receive sub requests]()
++ [Override the context and payload the client sends to the microservice]()
++ [Override the context and payload the microservice sends to the client]()
 
 ##### Client
-+ [Client request that doesn't return a response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#send-a-request-to-a-client-that-doesnt-return-a-response)
-+ [Client request that returns a single response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#send-a-request-to-a-client-that-returns-a-single-response)
-+ [Client request that can return more then one response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#send-a-request-to-a-client-that-can-send-more-then-one-response)
-+ [Client request that can receive sub requests](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#send-a-request-to-a-client-that-can-receive-sub-requests)
-
++ [Client request that doesn't return a response]()
++ [Client request that returns a single response]()
++ [Client request that can return more then one response]()
++ [Client request that can receive sub requests]()
++ [Override the context and payload the microservice sends to the client]()
++ [Override the context and payload the client sends to the microservice]()
 
 ***
 
@@ -147,6 +148,7 @@ microservice {
 
 }
 ```
+
 #### Client request that doesn't return a response
 
 ```javascript
@@ -217,6 +219,64 @@ client {
   response {
     description "Confirm the widget was received"
     uri "resource:///example/received/widget"
+  }
+
+  response {
+    description "Reply with an error"
+    uri "resource:///example/reply/error"
+  }
+
+}
+```
+
+#### Override the context and payload the microservice sends to the client
+
+```javascript
+client {
+
+  description "A new widget was received"
+  uri "client:///example/v1/new/widget"
+  context {
+    package "example
+    object "new-context"
+  }
+  payload {
+    package "example"
+    object "widget-instance"
+  }
+
+  response {
+    description "Confirm the widget was received"
+    uri "resource:///example/received/widget"
+  }
+
+  response {
+    description "Reply with an error"
+    uri "resource:///example/reply/error"
+  }
+
+}
+```
+
+#### Override the context and payload the client sends to the microservice
+
+```javascript
+client {
+
+  description "A new widget was received"
+  uri "client:///example/v1/new/widget"
+
+  response {
+    description "Confirm the widget was received"
+    uri "resource:///example/received/widget"
+    context {
+      package "example
+      object "new-context"
+    }
+    payload {
+      package "example"
+      object "generic-success"
+    }
   }
 
   response {
