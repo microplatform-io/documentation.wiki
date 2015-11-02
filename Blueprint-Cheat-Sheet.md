@@ -1,9 +1,17 @@
+##### Microservices
 + [Microservice that doesn't send a response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-doesnt-send-a-response)
 + [Microservice that sends a single response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-sends-a-single-response)
 + [Microservice that can send more then one response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-can-send-more-then-one-response)
 + [Microservice that can receive sub requests](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-can-receive-sub-requests)
 + [Override the object the client sends to the microservice](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#override-the-object-the-client-sends-to-the-microservice)
 + [Override the context object the client sends to the microservice](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#override-the-context-object-the-client-sends-to-the-microservice)
+
+##### Client
++ [Send a request to a client that doesn't return a response]()
+
+
+***
+
 
 #### Microservice that doesn't send a response
 
@@ -125,6 +133,17 @@ microservice {
     description "Failed to get a widget"
     uri "resource:///example/reply/error"
   }
+
+}
+```
+
+#### Send a request to a client that doesn't return a response
+
+```javascript
+microservice {
+
+  description "A new widget was received"
+  uri "microservice:///example/v1/new/widget"
 
 }
 ```
