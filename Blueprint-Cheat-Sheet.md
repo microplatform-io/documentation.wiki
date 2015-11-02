@@ -26,7 +26,7 @@ microservice {
 
   response {
     description "Successfully received a widget back"
-    uri "resource:///widgets/reply/widget-instance"
+    uri "resource:///example/reply/widget-instance"
   }
 
 }
@@ -42,7 +42,7 @@ microservice {
 
   response {
     description "Successfully received a widget back"
-    uri "resource:///widgets/reply/widget-instance"
+    uri "resource:///example/reply/widget-instance"
   }
 
   response {
@@ -68,7 +68,7 @@ microservice {
 
   response {
     description "Successfully received a widget back"
-    uri "resource:///widgets/reply/widget-instance"
+    uri "resource:///example/reply/widget-instance"
   }
 
   response {
@@ -93,7 +93,7 @@ microservice {
 
   response {
     description "Successfully received a widget back"
-    uri "resource:///widgets/reply/widget-instance"
+    uri "resource:///example/reply/widget-instance"
   }
 
   response {
@@ -118,7 +118,7 @@ microservice {
 
   response {
     description "Successfully received a widget back"
-    uri "resource:///widgets/reply/widget-instance"
+    uri "resource:///example/reply/widget-instance"
   }
 
   response {
