@@ -18,7 +18,7 @@ microservice {
 }
 ```
 
-### Microservice that can send more then one type of response
+### Microservice that can send more then one response
 
 The client sends a `Widget` object located in the `example` proto file, and can receive either a `Widgets.WidgetInstance` or an `Example.Error` object back.
 
