@@ -5,7 +5,7 @@
 + [Microservice that can receive sub requests](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-can-receive-sub-requests)
 + [Override the context and payload the client sends to the microservice](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#override-the-context-and-payload-the-client-sends-to-the-microservice)
 + [Override the context and payload the microservice returns to the client](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#override-the-context-and-payload-the-microservice-returns-to-the-client)
-+ [Adding documentation to explain how the microservice works]()
++ [Adding documentation to explain how the microservice works](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#adding-documentation-to-explain-how-the-microservice-works)
 
 ##### Client
 + [Client request that doesn't return a response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#client-request-that-doesnt-return-a-response)
@@ -14,6 +14,7 @@
 + [Client request that can receive sub requests](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#client-request-that-can-receive-sub-requests)
 + [Override the context and payload the microservice sends to the client](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#override-the-context-and-payload-the-microservice-sends-to-the-client)
 + [Override the context and payload the client returns to the microservice](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#override-the-context-and-payload-the-client-returns-to-the-microservice)
++ [Adding documentation to explain how the request works]()
 
 ***
 
@@ -304,6 +305,32 @@ client {
       package "example"
       object "generic-success"
     }
+  }
+
+  response {
+    description "Reply with an error"
+    uri "resource:///example/reply/error"
+  }
+
+}
+```
+
+#### Adding documentation to explain how the request works
+
+```javascript
+client {
+
+  description "A new widget was received"
+  uri "client:///example/v1/new/widget"
+
+  documentation "From time to time, new widgets pop into existance.
+                 Whenever this happens, this is how you are notified.
+                 You should save the widget and then confirm you
+                 received the widget."
+
+  response {
+    description "Confirm the widget was received"
+    uri "resource:///example/received/widget"
   }
 
   response {
