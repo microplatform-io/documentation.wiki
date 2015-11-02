@@ -12,6 +12,7 @@ microservice {
 
   description "Get a widget"
   uri "microservice:///example/v1/get/widget"
+
 }
 ```
 
