@@ -1,4 +1,4 @@
-+ Basic microservice that sends a response
++ [Basic microservice that sends a response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#basic-microservice-that-sends-a-response)
 
 ## Basic microservice that sends a response
 
