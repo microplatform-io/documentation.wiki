@@ -73,11 +73,6 @@ microservice {
   description "Get a widget"
   uri "microservice:///example/v1/get/widget"
 
-  request {
-    description "Abort getting the original widget and get a different one"
-    uri "resource:///example/get/widget"
-  }
-
   response {
     description "Successfully received a widget back"
     uri "resource:///example/reply/widget-instance"
@@ -86,6 +81,11 @@ microservice {
   response {
     description "Failed to get a widget"
     uri "resource:///example/reply/error"
+  }
+
+  request {
+    description "Abort getting the original widget and get a different one"
+    uri "resource:///example/get/widget"
   }
 
 }
@@ -206,11 +206,6 @@ client {
   description "A new widget was received"
   uri "client:///example/v1/new/widget"
 
-  request {
-    description "Kiss the widget that was just received"
-    uri "resource:///example/kiss/widget"
-  }
-
   response {
     description "Confirm the widget was kissed"
     uri "resource:///example/kissed/widget"
@@ -224,6 +219,11 @@ client {
   response {
     description "Reply with an error"
     uri "resource:///example/reply/error"
+  }
+
+  request {
+    description "Kiss the widget that was just received"
+    uri "resource:///example/kiss/widget"
   }
 
 }
