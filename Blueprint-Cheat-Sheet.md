@@ -34,7 +34,7 @@ microservice {
   }
 
   response {
-    description "Failed to retrieve a widget"
+    description "Failed to get a widget"
     uri "resource:///example/reply/error"
   }
 }
