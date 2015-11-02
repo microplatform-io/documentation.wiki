@@ -6,10 +6,10 @@
 + [Override the context and payload the client sends to the microservice](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#override-the-context-and-payload-the-client-sends-to-the-microservice)
 
 ##### Client
-+ [Send a request to a client that doesn't return a response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#send-a-request-to-a-client-that-doesnt-return-a-response)
-+ [Send a request to a client that returns a single response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#send-a-request-to-a-client-that-returns-a-single-response)
-+ [Send a request to a client that can send more then one response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#send-a-request-to-a-client-that-can-send-more-then-one-response)
-+ [Send a request to a client that can receive sub requests](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#send-a-request-to-a-client-that-can-receive-sub-requests)
++ [Client request that doesn't return a response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#send-a-request-to-a-client-that-doesnt-return-a-response)
++ [Client request that returns a single response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#send-a-request-to-a-client-that-returns-a-single-response)
++ [Client request that can send more then one response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#send-a-request-to-a-client-that-can-send-more-then-one-response)
++ [Client request that can receive sub requests](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#send-a-request-to-a-client-that-can-receive-sub-requests)
 
 
 ***
@@ -118,7 +118,7 @@ microservice {
 }
 ```
 
-#### Send a request to a client that doesn't return a response
+#### Client request that doesn't return a response
 
 ```javascript
 client {
@@ -129,7 +129,7 @@ client {
 }
 ```
 
-#### Send a request to a client that returns a single response
+#### Client request that returns a single response
 
 ```javascript
 client {
@@ -145,7 +145,7 @@ client {
 }
 ```
 
-#### Send a request to a client that can send more then one response
+#### Client request that can send more then one response
 
 ```javascript
 client {
@@ -166,7 +166,7 @@ client {
 }
 ```
 
-#### Send a request to a client that can receive sub requests
+#### Client request that can receive sub requests
 
 
 ```javascript
