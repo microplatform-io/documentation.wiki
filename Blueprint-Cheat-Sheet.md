@@ -237,7 +237,7 @@ client {
   description "A new widget was received"
   uri "client:///example/v1/new/widget"
   context {
-    package "example
+    package "example"
     object "new-context"
   }
   payload {
@@ -270,7 +270,7 @@ client {
     description "Confirm the widget was received"
     uri "resource:///example/received/widget"
     context {
-      package "example
+      package "example"
       object "new-context"
     }
     payload {
