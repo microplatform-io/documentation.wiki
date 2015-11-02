@@ -28,6 +28,7 @@ microservice {
     description "Successfully received a widget back"
     uri "resource:///widgets/reply/widget-instance"
   }
+
 }
 ```
 
@@ -48,6 +49,7 @@ microservice {
     description "Failed to get a widget"
     uri "resource:///example/reply/error"
   }
+
 }
 ```
 
@@ -73,6 +75,7 @@ microservice {
     description "Failed to get a widget"
     uri "resource:///example/reply/error"
   }
+
 }
 ```
 
@@ -97,6 +100,7 @@ microservice {
     description "Failed to get a widget"
     uri "resource:///example/reply/error"
   }
+
 }
 ```
 
@@ -121,5 +125,6 @@ microservice {
     description "Failed to get a widget"
     uri "resource:///example/reply/error"
   }
+
 }
 ```
