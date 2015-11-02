@@ -5,6 +5,7 @@
 + [Microservice that can receive sub requests](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-can-receive-sub-requests)
 + [Override the context and payload the client sends to the microservice](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#override-the-context-and-payload-the-client-sends-to-the-microservice)
 + [Override the context and payload the microservice returns to the client](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#override-the-context-and-payload-the-microservice-returns-to-the-client)
++ [Adding documentation to explain how the microservice works]()
 
 ##### Client
 + [Client request that doesn't return a response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#client-request-that-doesnt-return-a-response)
@@ -149,6 +150,32 @@ microservice {
 }
 ```
 
+#### Adding documentation to explain how the microservice works
+
+```javascript
+microservice {
+
+  description "Get a widget"
+  uri "microservice:///example/v1/get/widget"
+
+  documentation "Getting a widget is fairly straightforward.
+                 Just send an Example.Widget object and we'll return
+                 an Example.WidgetInstance if the widget exists.
+                 If for whatever reason the widget cannot be returned,
+                 we'll send you an Example.Error object"
+
+  response {
+    description "Successfully received a widget back"
+    uri "resource:///example/reply/widget-instance"
+  }
+
+  response {
+    description "Failed to get a widget"
+    uri "resource:///example/reply/error"
+  }
+
+}
+```
 #### Client request that doesn't return a response
 
 ```javascript
