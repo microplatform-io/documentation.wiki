@@ -1,3 +1,3 @@
 Welcome to the MicroPlatform.io wiki!
 
-For now, please view the pages on the right
+1. [Blueprint](https://github.com/microplatform-io/documentation/wiki/Blueprint)
