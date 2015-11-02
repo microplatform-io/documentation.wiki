@@ -153,7 +153,7 @@ microservice {
 
 #### Adding documentation to explain how the microservice works
 
-```javascript
+```
 microservice {
 
   description "Get a widget"
@@ -317,7 +317,7 @@ client {
 
 #### Adding documentation to explain how the request works
 
-```javascript
+```
 client {
 
   description "A new widget was received"
