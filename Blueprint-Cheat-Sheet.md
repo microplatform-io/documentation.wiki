@@ -177,7 +177,7 @@ client {
 
   response {
     description "Confirm the widget was received"
-    uri "resource:///example/reply/generic-success"
+    uri "resource:///example/received/widget"
   }
 
   response {
@@ -203,8 +203,12 @@ client {
   }
 
   response {
+    description "Confirm the widget was kissed"
+    uri "resource:///example/kissed/widget"
+  }
+  response {
     description "Confirm the widget was received"
-    uri "resource:///example/reply/generic-success"
+    uri "resource:///example/received/widget"
   }
 
   response {
