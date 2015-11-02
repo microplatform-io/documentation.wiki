@@ -1,4 +1,4 @@
-+ [Microservice that doesn't send a response]()
++ [Microservice that doesn't send a response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-doesnt-send-a-response)
 + [Microservice that sends a single response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-sends-a-single-response)
 + [Microservice that can send more then one response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-can-send-more-then-one-response)
 + [Microservice that can receive sub requests](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-can-receive-sub-requests)
@@ -7,6 +7,13 @@
 
 #### Microservice that doesn't send a response
 
+```javascript
+microservice {
+
+  description "Get a widget"
+  uri "microservice:///example/v1/get/widget"
+}
+```
 
 #### Microservice that sends a single response
 
