@@ -4,8 +4,6 @@
 
 ### Microservice that sends a single response
 
-The client sends a `Widget` object located in the `example` proto file, and receives back a `WidgetInstance` object that is located in the `widgets` proto file.
-
 ```javascript
 microservice {
 
@@ -20,8 +18,6 @@ microservice {
 ```
 
 ### Microservice that can send more then one response
-
-The client sends a `Widget` object located in the `example` proto file, and can receive either a `Widgets.WidgetInstance` or an `Example.Error` object back.
 
 ```javascript
 microservice {
@@ -42,8 +38,6 @@ microservice {
 ```
 
 ### Microservice that can receive sub requests
-
-The client sends a `Widget` object located in the `example` proto file, and can receive either a `Widgets.WidgetInstance` or an `Example.Error` object back. The client can also send a sub request containing an `Example.Widget` object.
 
 ```javascript
 microservice {
