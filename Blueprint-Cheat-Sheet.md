@@ -3,8 +3,8 @@
 + [Microservice that sends a single response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-sends-a-single-response)
 + [Microservice that can send more then one response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-can-send-more-then-one-response)
 + [Microservice that can receive sub requests](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#microservice-that-can-receive-sub-requests)
-+ [Override the object the client sends to the microservice](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#override-the-object-the-client-sends-to-the-microservice)
-+ [Override the context object the client sends to the microservice](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#override-the-context-object-the-client-sends-to-the-microservice)
++ [Override the context and payload the client sends to the microservice]()
+io/documentation/wiki/Blueprint-Cheat-Sheet#override-the-context-object-the-client-sends-to-the-microservice)
 
 ##### Client
 + [Send a request to a client that doesn't return a response](https://github.com/microplatform-io/documentation/wiki/Blueprint-Cheat-Sheet#send-a-request-to-a-client-that-doesnt-return-a-response)
@@ -97,34 +97,13 @@ microservice {
 
   description "Get a widget"
   uri "microservice:///example/v1/get/widget"
-  payload {
-    package "example"
-    object "widget-lookup"
-  }
-
-  response {
-    description "Successfully received a widget back"
-    uri "resource:///example/reply/widget-instance"
-  }
-
-  response {
-    description "Failed to get a widget"
-    uri "resource:///example/reply/error"
-  }
-
-}
-```
-
-#### Override the context object the client sends to the microservice
-
-```javascript
-microservice {
-
-  description "Get a widget"
-  uri "microservice:///example/v1/get/widget"
   context {
     package "example"
     object "new-context"
+  }
+  payload {
+    package "example"
+    object "widget-lookup"
   }
 
   response {
