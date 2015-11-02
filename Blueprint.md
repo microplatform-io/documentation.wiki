@@ -1,6 +1,6 @@
 ###What exactly is the blueprint?
 
-The blueprint is the contract between the client and the microservices. Your platform is defined by a blueprint, along with a set of protobufs. The blueprint uses a custom [IDL](https://en.wikipedia.org/wiki/Interface_description_language) that makes it easy for humans and computers to read and process.
+The blueprint is the contract between the client and the microservices. A platform is defined by a blueprint and a set of protobufs. The blueprint uses a custom [IDL](https://en.wikipedia.org/wiki/Interface_description_language) that makes it easy for humans and computers to read and process.
 
 ###How is the blueprint used?
 
