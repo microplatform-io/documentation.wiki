@@ -206,6 +206,7 @@ client {
     description "Confirm the widget was kissed"
     uri "resource:///example/kissed/widget"
   }
+
   response {
     description "Confirm the widget was received"
     uri "resource:///example/received/widget"
