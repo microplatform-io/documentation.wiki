@@ -1,4 +1,4 @@
-```protobuf
+```javascript
 platform "Micro Platform Compiler"
 company  "microplatform.io"
 
