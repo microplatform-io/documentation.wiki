@@ -40,9 +40,10 @@ message Blueprint {
   }
 
   optional string platform_name        = 1;
-  repeated Client clients              = 2;
-  repeated Context contexts            = 3;
-  repeated Microservice microservices  = 4;
+  optional string company              = 2;
+  repeated Client clients              = 3;
+  repeated Context contexts            = 4;
+  repeated Microservice microservices  = 5;
 
 }
 ```
