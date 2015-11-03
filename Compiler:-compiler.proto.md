@@ -1,5 +1,4 @@
-```protobuf
-syntax = "proto2";
+syntax = "proto3";
 
 package compiler;
 
@@ -32,8 +31,7 @@ message File {
   optional string contents  = 3;
 }
 
-message ProtoFile {
-  optional string filename  = 1;
-  optional string contents  = 2;
+message Import {
+  optional bool is_public  = 1;
+  optional string file     = 2;
 }
-```
