@@ -33,9 +33,10 @@ message Blueprint {
 
   message Request {
     optional string description         = 1;
-    optional string uri                 = 2;
-    optional Blueprint.Context context  = 3;
-    optional Blueprint.Payload payload  = 4;
+    optional string documentation       = 2;
+    optional string uri                 = 3;
+    optional Blueprint.Context context  = 4;
+    optional Blueprint.Payload payload  = 5;
   }
 
   optional string platform_name        = 1;
