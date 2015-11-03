@@ -1,4 +1,8 @@
 ```protobuf
+syntax = "proto3";
+
+package protobuf;
+
 message Enum {
   repeated EnumField fields  = 1;
 }
