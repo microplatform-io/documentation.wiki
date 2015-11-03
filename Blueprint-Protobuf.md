@@ -39,7 +39,7 @@ message Blueprint {
     optional Blueprint.Payload payload  = 5;
   }
 
-  optional string platform             = 1;
+  optional string platform_name        = 1;
   optional string company              = 2;
   repeated Client clients              = 3;
   repeated Context contexts            = 4;
