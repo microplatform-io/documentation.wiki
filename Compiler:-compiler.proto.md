@@ -1,3 +1,4 @@
+```protobuf
 syntax = "proto3";
 
 package compiler;
@@ -35,3 +36,4 @@ message Import {
   optional bool is_public  = 1;
   optional string file     = 2;
 }
+```
